@@ -94,6 +94,29 @@
     [Analysis slides](mathematics/2026/2026_2701_Mathsoc_Analysis.pdf),
     [Analysis recording](https://www.youtube.com/watch?v=ZVSiEUVVjnU)
 
+# Mathematics Problem of the Week 2026
+- [Week 1](frontend/static/workshops/mathematics/2026/POTW/2026%20Problem%20of%20the%20Week%20I.pdf)
+- [Week 2](frontend/static/workshops/mathematics/2026/POTW/2026%20Problem%20of%20the%20Week%20II.pdf)
+- [Week 3](frontend/static/workshops/mathematics/2026/POTW/2026%20Problem%20of%20the%20Week%20III.pdf)
+- [Week 4](frontend/static/workshops/mathematics/2026/POTW/2026%20Problem%20of%20the%20Week%20IV.pdf)
+- [Week 5](frontend/static/workshops/mathematics/2026/POTW/2026%20Problem%20of%20the%20Week%20V.pdf)
+- [Week 6](frontend/static/workshops/mathematics/2026/POTW/2026%20Problem%20of%20the%20Week%20VI.pdf)
+- [Week 7](frontend/static/workshops/mathematics/2026/POTW/2026%20Problem%20of%20the%20Week%20VII.pdf)
+
+# Math Circles 2026
+- Term 2 Week 9: [problems](frontend/static/workshops/mathematics/2026/Math%20Circles/T2W9%20Math%20Circle%20Questions.pdf)
+- Term 2 Week 10: [problems](frontend/static/workshops/mathematics/2026/Math%20Circles/T2W10%20Math%20Circle%20Questions.pdf)
+- Term 3 Week 1: [problems](frontend/static/workshops/mathematics/2026/Math%20Circles/T3W1%20Math%20Circle%20Questions.pdf), [solutions](frontend/static/workshops/mathematics/2026/Math%20Circles/T3W1%20Math%20Circle%20Solutions.pdf)
+- Term 3 Week 2: [problems](frontend/static/workshops/mathematics/2026/Math%20Circles/T3W2%20Math%20Circle%20Questions.pdf), [solutions](frontend/static/workshops/mathematics/2026/Math%20Circles/T3W2%20Math%20Circle%20Solutions.pdf)
+- Term 3 Week 3: [problems](frontend/static/workshops/mathematics/2026/Math%20Circles/T3W3%20Math%20Circle%20Questions.pdf), [solutions](frontend/static/workshops/mathematics/2026/Math%20Circles/T3W3%20Math%20Circle%20Solutions.pdf)
+- Term 3 Week 4: [problems](frontend/static/workshops/mathematics/2026/Math%20Circles/T3W4%20Math%20Circle%20Questions.pdf), [solutions](frontend/static/workshops/mathematics/2026/Math%20Circles/T3W4%20Math%20Circle%20Solutions.pdf)
+- Term 3 Week 5: [problems](frontend/static/workshops/mathematics/2026/Math%20Circles/T3W5%20Math%20Circle%20Questions.pdf), [solutions](frontend/static/workshops/mathematics/2026/Math%20Circles/T3W5%20Math%20Circle%20Solutions.pdf)
+- Term 3 Week 6: [problems](frontend/static/workshops/mathematics/2026/Math%20Circles/T3W6%20Math%20Circle%20Questions.pdf), [solutions](frontend/static/workshops/mathematics/2026/Math%20Circles/T3W6%20Math%20Circle%20Solutions.pdf)
+- Term 3 Week 7: [problems](frontend/static/workshops/mathematics/2026/Math%20Circles/T3W7%20Math%20Circle%20Questions.pdf), [solutions](frontend/static/workshops/mathematics/2026/Math%20Circles/T3W7%20Math%20Circle%20Solutions.pdf)
+- Term 3 Week 8: [problems](frontend/static/workshops/mathematics/2026/Math%20Circles/T3W8%20Math%20Circle%20Questions.pdf), [solutions](frontend/static/workshops/mathematics/2026/Math%20Circles/T3W8%20Math%20Circle%20Solutions.pdf)
+- Term 3 Week 9: [problems](frontend/static/workshops/mathematics/2026/Math%20Circles/T3W9%20Math%20Circle%20Questions.pdf), [solutions](frontend/static/workshops/mathematics/2026/Math%20Circles/T3W9%20Math%20Circle%20Solutions.pdf)
+- Term 3 Week 10: [problems](frontend/static/workshops/mathematics/2026/Math%20Circles/T3W10%20Math%20Circle%20Questions.pdf), [solutions](frontend/static/workshops/mathematics/2026/Math%20Circles/T3W10%20Math%20Circle%20Solutions.pdf)
+
 # Programming 2025
 -   Term 1 Week 2 - Intro to Competitive Programming:
     [slides](programming/2025/t1w2.pdf)
